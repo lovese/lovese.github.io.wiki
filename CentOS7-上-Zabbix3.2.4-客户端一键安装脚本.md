@@ -20,7 +20,7 @@ yes |cp /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
 ntpdate time.windows.com
 
 #下载zabbix
-wget -O ${SRC}/zabbix-3.2.4.tar.gz https://master.dl.sourceforge.net/project/zabbix/ZABBIX%20Latest%20Stable/3.2.4/zabbix-3.2.4.tar.gz
+wget -O ${SRC}/zabbix-3.2.4.tar.gz \ https://master.dl.sourceforge.net/project/zabbix/ZABBIX%20Latest%20Stable/3.2.4/zabbix-3.2.4.tar.gz
 
 #解压：
 tar zxf ${SRC}/zabbix-3.2.4.tar.gz -C ${SRC}/
